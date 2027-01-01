@@ -33,7 +33,7 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Bucin Stuff"
+const pengirim = "Januastra, Ji"
 
 const pesan = `dear Jemima G
 
