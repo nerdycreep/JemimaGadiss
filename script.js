@@ -35,9 +35,7 @@ jam.innerHTML = `${hour}:${minutes}`
 
 const pengirim = "Januastra, Ji"
 
-const pesan = `dear Jemima G
-
-i’m sorry we didn’t get to talk much today, maaf yaaa hari ini aku cuma bisa ngobrol sebentar sama kamu. i wish we had more time to talk, because honestly, talking to u is one of my favorite parts of the day.
+const pesan = `i’m sorry we didn’t get to talk much today, maaf yaaa hari ini aku cuma bisa ngobrol sebentar sama kamu. i wish we had more time to talk, because honestly, talking to u is one of my favorite parts of the day.
 
 i hope u know that even when we don’t talk much, i still think about u and love u just as much. jangan pernah mikir kalau aku bosen sama kamu, okay sayang?
 
